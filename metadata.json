@@ -1,0 +1,6 @@
+{
+  "name": "টালিখাতা — ব্যক্তিগত লোন ও সাপ্তাহিক আদায় লেজার",
+  "description": "একক পরিচালকের জন্য ব্যক্তিগত লোন, ৪ সপ্তাহের কিস্তি হিসাব, গ্রাহক নিরাপত্তা তথ্য এবং সাপ্তাহিক আদায় ব্যবস্থাপনা অ্যাপ।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
